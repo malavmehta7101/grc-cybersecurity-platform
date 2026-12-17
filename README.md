@@ -150,7 +150,7 @@ Expanded into **15 functional modules** total, covering risk, compliance, govern
 
 ### Option 1 — Download & open locally
 ```bash
-git clone https://github.com/YOURUSERNAME/grc-cybersecurity-platform.git
+git clone https://github.com/malavmehta7101/grc-cybersecurity-platform.git
 cd grc-cybersecurity-platform
 open index.html          # macOS
 start index.html         # Windows
